@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "df2aeb89-d9ab-4bfa-8cc6-ce2c2329b9b6"
+      }
+    },
+    "android": {
+      "package": "com.italoromulo.dashboard"
+    }
+  }
+}
